@@ -1,18 +1,17 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App,{appAction, appLoader} from './App.js';
-import reportWebVitals from './reportWebVitals.js';
+import App,{appAction, appLoader} from './App';
 import { createBrowserRouter, redirect, RouterProvider, } from 'react-router-dom';
-import Error from "./components/errors/errorelement.js";
-import Login, {loginAction} from "./components/login/login.js";
-import Topicmain,{topicLoader,newtopicAction} from './components/topics/topicmain.js';
-import Overview,{overviewLoader,overviewAction} from "./components/topics/overview.js";
-import Tasks, { taskAction, taskLoader } from "./components/tasks/taskbar.js";
-import Notes, {cardsAction,cardsLoader} from "./components/notes/notesbar.js";
+import Error from "./components/errors/errorelement.jsx";
+import Login, {loginAction} from "./components/login/login.jsx";
+import Topicmain,{topicLoader,newtopicAction} from './components/topics/topicmain.jsx';
+import Overview,{overviewLoader,overviewAction} from "./components/topics/overview.jsx";
+import Tasks, { taskAction, taskLoader } from "./components/tasks/taskbar.jsx";
+import Notes, {cardsAction,cardsLoader} from "./components/notes/notesbar.jsx";
 import axios from "axios";
-import Welcome from './components/homepage/welcome.js';
-import Spinner from './components/spinners/loadingspinner.js';
+import Welcome from './components/homepage/welcome.jsx';
+import Spinner from './components/spinners/loadingspinner.jsx';
 
 
 const router = createBrowserRouter([
@@ -74,5 +73,5 @@ root.render(
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+
  

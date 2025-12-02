@@ -1,4 +1,4 @@
-import Topics from "./topic.js";
+import Topics from "./topic.jsx";
 import axios from "axios";
 import { useState,useEffect } from "react";
 import {Form,redirect,useLoaderData,useNavigation,useRevalidator} from "react-router-dom";
@@ -6,7 +6,7 @@ import {Form,redirect,useLoaderData,useNavigation,useRevalidator} from "react-ro
 export async function topicLoader() {
     
     try {
-        const response = await axios.get(`${process.env.REACT_APP_API_URL}/topics`,{withCredentials:true});
+        const response = await axios.get(`${import.meta.env.VITE_API_URL}/topics`,{withCredentials:true});
         return response.data;
     }
     catch (err) {
@@ -21,7 +21,7 @@ export async function newtopicAction({params,request}) {
     const data = Object.fromEntries(formdata.entries());
     
     try {
-        const response = await axios.post(`${process.env.REACT_APP_API_URL}/newtopic`,data,{
+        const response = await axios.post(`${import.meta.env.VITE_API_URL}/newtopic`,data,{
             withCredentials:true,
             headers:{
                 "Content-Type": "application/x-www-form-urlencoded",

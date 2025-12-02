@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { use, useContext } from "react";
-import { Logger } from "../../App.js";
+import { Logger } from "../../App.jsx";
 
 export default function Welcome() {
 

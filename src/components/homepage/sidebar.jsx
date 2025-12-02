@@ -1,5 +1,5 @@
 import { Link,useLocation} from "react-router-dom";
-import Timer from "../timer/timer.js";
+import Timer from "../timer/timer.jsx";
 import { useState,useEffect } from "react";
 import axios from "axios";
 import topicimg from "../../assets/icons/topic.svg";
@@ -25,7 +25,7 @@ useEffect(() => {
 
   const verifier =  async (patharr) => {
     try {
-        const response = await axios.post(`${process.env.REACT_APP_API_URL}/timerverify`,{pathname:patharr},{withCredentials:true, headers:{
+        const response = await axios.post(`${import.meta.env.VITE_API_URL}/timerverify`,{pathname:patharr},{withCredentials:true, headers:{
             "Content-Type": "application/json",
         }});
         if(response.data.sucess) {
